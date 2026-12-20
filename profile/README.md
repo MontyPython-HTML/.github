@@ -2,6 +2,8 @@
 
 <img src="./images/mp.png" />
 
+<hr>
+
 We're an undergraduate group/team studying computer science and engineering at Louisiana State University. This org is used to hold our projects for either hackathons, or be a vault for our personal projects we're all working on together.
 
 ## Meet the Team
@@ -20,7 +22,7 @@ We're an undergraduate group/team studying computer science and engineering at L
 
 Our HackRice 2026 submission. We built a live stock simulator using real market data. The idea is to teach the layman about trading and stocks.
 
----
+<hr>
 
 ### [Chord Hero](https://github.com/MontyPython-HTML/ChordHero)
 
@@ -28,7 +30,7 @@ Our HackRice 2026 submission. We built a live stock simulator using real market 
 
 Our WiCS 2026 Hackathon submission. Imagine if learning guitar was like playing guitar hero.
 
----
+<hr>
 
 ### [Biodex](https://github.com/MontyPython-HTML/Biodex)
 
