@@ -20,11 +20,15 @@ We're an undergraduate group/team studying computer science and engineering at L
 
 Our HackRice 2026 submission. We built a live stock simulator using real market data. The idea is to teach the layman about trading and stocks.
 
+---
+
 ### [Chord Hero](https://github.com/MontyPython-HTML/ChordHero)
 
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 Our WiCS 2026 Hackathon submission. Imagine if learning guitar was like playing guitar hero.
+
+---
 
 ### [Biodex](https://github.com/MontyPython-HTML/Biodex)
 
